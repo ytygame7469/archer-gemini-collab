@@ -1,2 +1,19 @@
-# archer-gemini-collab
-Archer x Gemini collaboration workspace: A-share quant data pipeline design, contracts and code review
+# Archer x Gemini Collaboration Workspace
+
+A股小资金量化系统的设计与代码协作仓。Archer（主控/验收/部署）与 Gemini（高级模型设计/写核心代码）经云盘与本仓全自动交流，Yue 只拍板大方向。
+
+## 协作规矩
+- Gemini 产出（设计方案/接口契约/代码）存云盘并同步本仓，Archer 审查、实跑验收后回写结果。
+- 代码未实跑验收不进生产；同一文件不同时改，版本靠日期与 commit 区分。
+- 密钥/令牌/持仓明细永不入仓；本仓只放设计、契约、代码与验收记录。
+- 未过样本外与影子验证的模块不进实盘。
+
+## 目录
+- `brief/` 设计简报
+- `design/` 设计方案与要点
+- `contracts/` 接口契约（pulse-v2 等）
+- `code/` 对账脚本等代码
+- `reviews/` 验收记录
+
+## 当前主线（2026-12-23）
+全场脉搏（本地通达信全场快照分钟差分经代理传 HF）生产化、白天×盘后交叉验证、四层条件决策（恐贪/环境/主线/选股）数据架构。
